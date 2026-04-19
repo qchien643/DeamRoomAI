@@ -1,0 +1,12 @@
+blender-mcp/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.DS_Store
+data/models/
+data/db/qdrant_storage/
+data/db/furniture.db
+thumbnails/

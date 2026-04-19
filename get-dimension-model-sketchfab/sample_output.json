@@ -1,0 +1,155 @@
+{
+  "uid": "52da52f882e242aba646980e9757ef9f",
+  "name": "bed",
+  "description": "modern bed",
+  "tags": [
+    {
+      "name": "bed",
+      "slug": "bed",
+      "uri": "https://api.sketchfab.com/v3/tags/bed"
+    },
+    {
+      "name": "bedroom",
+      "slug": "bedroom",
+      "uri": "https://api.sketchfab.com/v3/tags/bedroom"
+    },
+    {
+      "name": "furniture",
+      "slug": "furniture",
+      "uri": "https://api.sketchfab.com/v3/tags/furniture"
+    },
+    {
+      "name": "model",
+      "slug": "model",
+      "uri": "https://api.sketchfab.com/v3/tags/model"
+    }
+  ],
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "name": "Furniture & Home",
+      "slug": "furniture-home",
+      "uri": "https://api.sketchfab.com/v3/categories/606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/c999ae9e0525ccfb8fd8953190d5307d-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/800x450.png"
+        }
+      ]
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "b1ae4221b9cb4910abed5e5e05c7dddf",
+        "width": 1920,
+        "height": 1080,
+        "size": 479660,
+        "url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/832e5f4cf1c3499a9fd308e33815ba49.jpeg"
+      },
+      {
+        "uid": "0cc5fb4e3d564a48833f2c59eaf64842",
+        "width": 1024,
+        "height": 576,
+        "size": 69014,
+        "url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/dfe5e5d4e6034fd29ce265b803b4d58c.jpeg"
+      },
+      {
+        "uid": "f2ae96abd25045d7878798453c87e26b",
+        "width": 720,
+        "height": 405,
+        "size": 29808,
+        "url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/5d57696eb98a4bd697ce6f129af1d301.jpeg"
+      },
+      {
+        "uid": "27425da2edb644f49937aa11274a5dc2",
+        "width": 256,
+        "height": 144,
+        "size": 4343,
+        "url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/2c95e4abc05f48d389f84bbbbbd0aa08.jpeg"
+      },
+      {
+        "uid": "90ea1e5b08ff46e4a8d294b2e0866781",
+        "width": 64,
+        "height": 36,
+        "size": 1088,
+        "url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/95c7b12823a64a5ba2342730adfbf488.jpeg"
+      }
+    ]
+  },
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "isDownloadable": true,
+  "vertexCount": 856800,
+  "faceCount": 1707676,
+  "viewCount": 62835,
+  "downloadCount": 37026,
+  "all_keys": [
+    "animationCount",
+    "categories",
+    "commentCount",
+    "createdAt",
+    "description",
+    "downloadCount",
+    "editorUrl",
+    "embedUrl",
+    "faceCount",
+    "hasCommentsDisabled",
+    "isAgeRestricted",
+    "isDownloadable",
+    "isProtected",
+    "license",
+    "likeCount",
+    "materialCount",
+    "name",
+    "pbrType",
+    "price",
+    "publishedAt",
+    "soundCount",
+    "source",
+    "staffpickedAt",
+    "status",
+    "tags",
+    "textureCount",
+    "thumbnails",
+    "uid",
+    "updatedAt",
+    "uri",
+    "user",
+    "vertexCount",
+    "viewCount",
+    "viewerUrl"
+  ]
+}
